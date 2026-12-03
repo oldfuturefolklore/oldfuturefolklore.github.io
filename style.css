@@ -352,6 +352,19 @@ body {
     color: #888888;
 }
 
+/* =========================
+   EVENT
+========================= */
+
+#event p {
+    margin-bottom: 25px;
+    padding-bottom: 25px;
+    border-bottom: 1px solid rgba(255, 255, 255, 0.2);
+}
+
+#event p:last-child {
+    border-bottom: none;
+}
 
 /* =========================
    フッター
