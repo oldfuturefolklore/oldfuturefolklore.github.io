@@ -378,6 +378,14 @@ body {
     border-bottom: 1px solid #333;
 }
 
+.event-list span {
+    display: inline-block;
+
+    width: 120px;
+
+    color: #888888;
+}
+
 /* =========================
    フッター
 ========================= */
