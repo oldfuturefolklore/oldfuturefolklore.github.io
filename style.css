@@ -356,7 +356,7 @@ body {
    EVENT
 ========================= */
 
-#event p {
+/* #event p {
     margin-bottom: 25px;
     padding-bottom: 25px;
     border-bottom: 1px solid rgba(255, 255, 255, 0.2);
@@ -364,6 +364,18 @@ body {
 
 #event p:last-child {
     border-bottom: none;
+} */
+
+.event-list {
+    border-top: 1px solid #333;
+}
+
+.event-list p {
+    margin: 0;
+
+    padding: 18px 5px;
+
+    border-bottom: 1px solid #333;
 }
 
 /* =========================
